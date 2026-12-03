@@ -60,15 +60,6 @@ It is designed for people who want to save long conversations in a readable form
 - No ads
 - No extra account required
 
----
-
-## Screenshots
-
-### Popup UI
-![ChatVault UI](./assets/screenshot-popup.png)
-
-### Export example
-![ChatVault Export Example](./assets/screenshot-export.png)
 
 ---
 
