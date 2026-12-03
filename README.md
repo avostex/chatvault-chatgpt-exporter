@@ -5,7 +5,11 @@
 <p align="center">
   <img src="./assets/chatvault-banner.png" alt="ChatVault banner" width="100%">
 </p>
-
+<p align="center">
+  <a href="https://github.com/rpurts/chatvault-chatgpt-exporter/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD_CHATVAULT-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download ChatVault">
+  </a>
+</p>
 <p align="center">
   <a href="https://github.com/rpurts/chatvault-chatgpt-exporter/releases/latest">
     <img src="https://img.shields.io/github/v/release/rpurts/chatvault-chatgpt-exporter?label=release&style=for-the-badge" alt="Latest release">
